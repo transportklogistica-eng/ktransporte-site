@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transport Company</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#d90000;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+height:400px;
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+}
+
+.container{
+padding:40px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+}
+
+button{
+background:#d90000;
+color:white;
+padding:12px 20px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Fast Transport</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Fleet</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero">
+Fast Cargo Transport
+</div>
+
+<div class="container">
+
+<h2>Our Fleet</h2>
+
+<div class="card">
+<h3>Van 17 m³</h3>
+<p>Perfect for small moving jobs.</p>
+</div>
+
+<div class="card">
+<h3>Truck 24 m³</h3>
+<p>Best for apartment moves.</p>
+</div>
+
+<div class="card">
+<h3>Truck 50 m³</h3>
+<p>Large logistics transport.</p>
+</div>
+
+<h2>Order Transport</h2>
+
+<form>
+
+<input placeholder="Your name"><br><br>
+
+<input placeholder="Phone"><br><br>
+
+<input placeholder="From"><br><br>
+
+<input placeholder="To"><br><br>
+
+<button>Send Request</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
